@@ -1,0 +1,29 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Office temp files
+.DS_Store
+Thumbs.db
+~$*
+
+# Logs
+*.log
+
+# Large raw data / binaries
+数据/trip.sql
+数据/*.sql
+环境配置/*.tar.gz
+环境配置/*.jar
+*.zip
+
+# Local secrets
+.env
+.env.*
