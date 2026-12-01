@@ -2,6 +2,14 @@
 
 仓库不包含原始数据文件 `trip.sql`（约 79.6 MB，MySQL dump），避免 Git 仓库体积过大。
 
+原始数据已发布到 GitHub Releases：
+
+- Release 页面：https://github.com/windy662/ride-hailing-dw/releases/tag/v1.0.0
+- 直接下载：https://github.com/windy662/ride-hailing-dw/releases/download/v1.0.0/trip.sql
+- SHA256：`0e6834715cc0ceefd0aefd34822984c066e563c6adb9574a1c8fb166ab7a86aa`
+- 文件大小：83,488,870 字节（约 79.6 MB）
+- 校验文件：https://github.com/windy662/ride-hailing-dw/releases/download/v1.0.0/trip.sql.sha256
+
 ## 本地导入
 
 1. 将 `trip.sql` 放到本目录下（`数据/trip.sql`）；
@@ -31,5 +39,6 @@ SOURCE 数据/trip.sql;
 | `prize` | 奖品 |
 | `record` | 流水记录 |
 | `review` | 评价 |
+
 
 

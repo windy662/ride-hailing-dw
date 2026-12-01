@@ -70,7 +70,12 @@ flowchart LR
 
 ## 数据说明
 
-仓库**不包含** `数据/trip.sql`（约 79.6 MB 的 MySQL 原始数据），避免仓库体积过大。
+仓库**不包含** `数据/trip.sql`（约 79.6 MB 的 MySQL 原始数据），避免仓库体积过大。原始数据已发布到 GitHub Releases：
+
+- Release 页面：https://github.com/windy662/ride-hailing-dw/releases/tag/v1.0.0
+- 直接下载：https://github.com/windy662/ride-hailing-dw/releases/download/v1.0.0/trip.sql
+- SHA256：`0e6834715cc0ceefd0aefd34822984c066e563c6adb9574a1c8fb166ab7a86aa`
+- 文件大小：83,488,870 字节（约 79.6 MB）
 
 本地运行时：
 
