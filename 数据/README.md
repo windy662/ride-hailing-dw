@@ -32,8 +32,4 @@ SOURCE 数据/trip.sql;
 | `record` | 流水记录 |
 | `review` | 评价 |
 
-## 注意
 
-- `trip.sql` 已加入 `.gitignore`，不要提交到 GitHub；
-- 如果需要共享数据，建议放到网盘、对象存储或 GitHub Releases，并在 README 中提供下载方式；
-- 数据仅用于学习和演示，使用前请确认脱敏和授权情况。
